@@ -120,7 +120,7 @@ Config.Openables = {
         },
     },
     emsstarterbox = {
-        job = 'ambulance',
+        job = { 'ambulance', 'fire' }, -- fire are paramedics too (sold in ef_shops firearmory)
         prop = 'xm_prop_x17_bag_med_01a',
         rewards = {
             { item = 'medbag',            amount = 1 },
